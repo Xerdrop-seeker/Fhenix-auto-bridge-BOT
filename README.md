@@ -1,7 +1,7 @@
 
 # Fhenix Auto Bridge Bot 🌉
 
-An automated bot for bridging ETH to Fhenix testnet with customizable daily transaction targets and smart gas management.
+An automated bot for bridging ETH to Fhenix testnet with customizable daily transaction targets and smart gas management
 
 **GitHub Repository**: https://github.com/Xerdrop-seeker/Fhenix-auto-bridge-BOT
 
